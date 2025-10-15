@@ -25,7 +25,7 @@ class DashBoardScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Dashboard')),//AppBar
+        title: Text('Dashboardscreen')),//AppBar
       body: Container(
         color: Colors.blue.shade500),//Container
     );//Scaffold
